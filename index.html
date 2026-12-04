@@ -1,277 +1,174 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111013"><meta name="description" content="Yogesh Murala — Applied AI engineer building agentic systems, retrieval pipelines and practical ML infrastructure.">
-<title>Yogesh Murala — Applied AI Engineer</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#0a1016;--panel:#111c23;--panel2:#16242b;--line:#294047;--text:#edf6f3;--muted:#9eafb0;--accent:#b9f37e;--accent2:#85c8c0;--w:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "DM Sans",sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:var(--accent);color:#08130c}h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.12;letter-spacing:-.045em}h1{font-size:clamp(3.2rem,7.4vw,7rem);margin-bottom:25px;max-width:850px}h2{font-size:clamp(2rem,4vw,3.65rem);margin-bottom:14px}h3{font-size:1.45rem;margin-bottom:12px}.wrap{width:min(var(--w),calc(100% - 48px));margin-inline:auto}.muted{color:var(--muted)}.eyebrow{font-family:"Space Grotesk",sans-serif;font-size:.79rem;letter-spacing:.19em;font-weight:700;color:var(--accent);text-transform:uppercase}.grain{position:fixed;inset:0;pointer-events:none;z-index:30;opacity:.13;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.13'/%3E%3C/svg%3E")}
-header{position:sticky;top:0;z-index:20;background:rgba(10,16,22,.87);backdrop-filter:blur(18px);border-bottom:1px solid #23323b}.nav{display:flex;align-items:center;justify-content:space-between;min-height:77px;gap:24px}.brand{font-family:"Space Grotesk";font-size:1.15rem;font-weight:700;letter-spacing:-.06em}.brand span{color:var(--accent)}nav{display:flex;gap:27px}nav a{font-size:.89rem;color:var(--muted);transition:.2s}nav a:hover,nav a:focus-visible{color:var(--accent)}.nav-link{font-size:.86rem;border:1px solid var(--line);padding:10px 15px;border-radius:50px;white-space:nowrap}.nav-link:hover{border-color:var(--accent);color:var(--accent)}
-.hero{position:relative;min-height:calc(100vh - 77px);display:flex;align-items:center;padding:100px 0 112px;isolation:isolate}.hero:before{content:"";position:absolute;z-index:-1;width:760px;height:760px;right:-280px;top:-190px;background:radial-gradient(circle,#24453c 0%,rgba(25,56,50,.65) 24%,transparent 68%);opacity:.9}.hero-grid{position:absolute;inset:0;z-index:-2;background-image:linear-gradient(#223a3c55 1px,transparent 1px),linear-gradient(90deg,#223a3c55 1px,transparent 1px);background-size:68px 68px;mask-image:linear-gradient(90deg,transparent 17%,black 100%);opacity:.33}.hero-inner{position:relative}.hero .intro{display:flex;align-items:center;gap:11px;margin-bottom:30px}.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px #b9f37e20}.hero h1 em{font-style:normal;color:var(--accent)}.lead{font-size:clamp(1.08rem,1.75vw,1.35rem);max-width:700px;color:#b7c6c6;line-height:1.65}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;gap:19px;justify-content:center;padding:14px 22px;border-radius:6px;font-weight:700;font-size:.93rem;transition:.2s;border:1px solid var(--line)}.btn.primary{color:#102216;background:var(--accent);border-color:var(--accent)}.btn.primary:hover{background:#d2ff9f;transform:translateY(-2px)}.btn.secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-2px)}.hero-bottom{display:flex;gap:35px;flex-wrap:wrap;margin-top:75px;color:var(--muted);font-size:.89rem}.hero-bottom strong{color:var(--text);font-weight:700}.abstract{position:absolute;right:6%;top:12%;width:300px;height:300px;opacity:.35;pointer-events:none;border:1px solid var(--accent2);border-radius:50%;box-shadow:0 0 0 48px #85c8c011,0 0 0 96px #85c8c009;animation:float 8s ease-in-out infinite}.abstract:before,.abstract:after{content:"";position:absolute;border:1px dashed var(--accent);inset:45px;border-radius:50%;transform:rotate(25deg)}.abstract:after{inset:95px;background:var(--accent);opacity:.18}@keyframes float{50%{transform:translateY(22px) rotate(8deg)}}section{scroll-margin-top:90px}.section{padding:112px 0;border-top:1px solid #1b2b32}.section-head{display:flex;justify-content:space-between;gap:40px;align-items:end;margin-bottom:44px}.section-head p{max-width:510px;margin-bottom:0}.projects{display:grid;grid-template-columns:1fr 1fr;gap:20px}.project{position:relative;border:1px solid var(--line);background:linear-gradient(155deg,#17272c,#10191f);padding:31px;border-radius:9px;min-height:330px;display:flex;flex-direction:column;transition:.25s;overflow:hidden}.project:hover{transform:translateY(-5px);border-color:#87b99a}.project.featured{grid-column:span 2;display:grid;grid-template-columns:1.25fr 1fr;gap:36px;min-height:350px;background:linear-gradient(120deg,#152b28,#111c22)}.project .number{font-size:.75rem;letter-spacing:.16em;color:var(--accent);font-weight:700}.project h3{font-size:clamp(1.5rem,2.45vw,2rem);margin:18px 0 14px}.project p{color:#a9bbba;max-width:590px;margin-bottom:22px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{border:1px solid #37514b;border-radius:3px;color:#bfcecb;font-size:.72rem;padding:5px 9px}.project-link{display:inline-flex;gap:11px;align-items:center;color:var(--accent);font-weight:700;font-size:.86rem;margin-top:27px}.project-link:hover{text-decoration:underline}.visual{align-self:center;display:grid;gap:12px;width:100%;max-width:380px}.visual>div{background:#1a3430;border:1px solid #416b57;border-radius:6px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;font-size:.84rem;color:#d2e6d8}.visual .arrow{font-size:1.1rem;color:var(--accent)}.visual small{font-size:.7rem;color:var(--accent)}.visual .dividerline{height:17px;border-left:1px dashed var(--accent);margin-left:22px;opacity:.55}.callout{margin-top:22px;padding:16px 22px;border-left:2px solid var(--accent);background:#162821;color:#c9dfd3;font-size:.9rem}.metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:42px 0}.metric{background:#142127;border:1px solid var(--line);padding:28px;border-radius:7px}.metric strong{display:block;color:var(--accent);font:700 clamp(2rem,4vw,3.2rem)/1 "Space Grotesk";letter-spacing:-.05em}.metric p{margin:15px 0 0;font-size:.85rem;color:var(--muted)}.experience{display:grid;grid-template-columns:240px 1fr;gap:55px;border-top:1px solid var(--line);padding:37px 0}.experience:first-of-type{border-top:0}.experience .period{color:var(--muted);font-size:.87rem}.experience .org{color:var(--accent);font-weight:700;font-size:.87rem}.experience h3{margin:7px 0 12px}.experience p{color:#adbdba;max-width:710px}.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skillbox{background:#111d22;border:1px solid var(--line);padding:28px;border-radius:7px}.skillbox h3{font-size:1.16rem;margin-bottom:15px}.skillbox p{color:var(--muted);font-size:.9rem;margin-bottom:0}.about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:70px;align-items:start}.about-grid p{font-size:1.09rem;color:#b7c5c1;max-width:680px}.aside{background:#142229;border:1px solid var(--line);padding:26px;border-radius:8px}.aside p{font-size:.91rem;margin:0 0 16px}.aside p:last-child{margin:0}.contact{padding:110px 0 115px;background:radial-gradient(ellipse at 80% 90%,#24473565,transparent 50%)}.contact h2{max-width:760px}.contact p{max-width:620px;color:var(--muted)}footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:.84rem}.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:15px}.foot a{color:var(--text)}:focus-visible{outline:2px solid var(--accent);outline-offset:4px}@media(max-width:900px){nav{gap:15px}.abstract{width:190px;height:190px;right:-60px;top:30px;opacity:.15}.about-grid{gap:30px}.skills{grid-template-columns:1fr 1fr}}@media(max-width:700px){.wrap{width:min(var(--w),calc(100% - 34px))}.nav{min-height:68px}nav{display:none}.hero{min-height:auto;padding:95px 0 82px}.hero-bottom{margin-top:55px;gap:15px 25px}.section{padding:72px 0}.section-head{display:block}.projects,.project.featured,.about-grid,.skills,.metric-grid{display:grid;grid-template-columns:1fr}.project.featured{grid-column:span 1}.project{min-height:0;padding:24px}.visual{margin-top:10px}.experience{grid-template-columns:1fr;gap:10px}.contact{padding:75px 0}.btn{flex:1}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
-
-
-
-/* NOIR EDITION — ink, crimson, warm ivory; no cyan, blue glows or HUD chrome */
-:root{--bg:#111013;--panel:#1b181b;--panel2:#231d20;--line:#534348;--text:#f6e9dc;--muted:#c2b3a9;--accent:#e43c47;--accent2:#f3d9b7;--w:1160px}
-html{scroll-padding-top:78px}body{background:#111013;color:var(--text);background-image:none}h1,h2,h3{font-family:"Space Grotesk",sans-serif}header{background:rgba(16,14,17,.96);border-bottom:1px solid #574149}.brand span,.eyebrow{color:var(--accent)}nav a{color:#d0beb7}nav a:hover,nav a:focus-visible{color:#fa5b60}.nav-link{border-color:#a37e79}.nav-link:hover{color:#ff666e;border-color:#ff666e}
-.noir-hero{isolation:isolate;display:block;min-height:0!important;padding:65px 0 0!important;background:#171317!important;overflow:hidden}.noir-hero:before{display:none!important}.noir-grain{position:absolute;inset:0;pointer-events:none;z-index:-1;opacity:.3;background:repeating-linear-gradient(0deg,transparent 0 5px,#2a1b1e 5px 6px),radial-gradient(circle at 70% 30%,#5d2527,transparent 52%)}.web-corner{position:absolute;top:-370px;right:-370px;width:900px;height:900px;opacity:.16;pointer-events:none;background:repeating-radial-gradient(circle,transparent 0 56px,#df5250 57px 59px,transparent 60px 76px),repeating-conic-gradient(transparent 0 29deg,#df5250 29.3deg 29.6deg,transparent 30deg 45deg);border-radius:50%;transform:rotate(15deg);mask-image:radial-gradient(circle,#000 20%,#000 70%,transparent 82%)}
-.noir-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(315px,.82fr);gap:clamp(35px,6vw,85px);align-items:center;padding-bottom:85px}.noir-copy{position:relative;z-index:2}.noir-index{font:700 .78rem "Space Grotesk";letter-spacing:.11em;color:#f9e7d7;display:flex;align-items:center;gap:9px;margin-bottom:58px}.red-square{width:10px;height:10px;background:var(--accent);transform:rotate(45deg)}.noir-index-r{margin-left:auto;color:#a38c88;font-size:.68rem}.noir-tag{font-size:.74rem;letter-spacing:.16em;margin-bottom:19px;color:#ff7977}.noir-headline{font-size:clamp(3.5rem,6.8vw,7rem);font-weight:700;line-height:.91;letter-spacing:-.095em;margin:0 0 31px}.noir-headline span{display:block;white-space:nowrap}.hero-outline{-webkit-text-stroke:1.5px #f4e7d5;color:transparent}.hero-accent{color:var(--accent)}.noir-headline .dot{display:inline;color:#f4e7d5}.noir-statement{font:600 clamp(1.25rem,2vw,1.95rem)/1.35 "Space Grotesk";letter-spacing:-.032em;color:#f6e8d7;max-width:570px;margin-bottom:13px}.noir-description{font-size:1rem;line-height:1.75;color:#cbbcb3;max-width:555px;margin-bottom:33px}.noir-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:55px}.noir-btn{font:700 .77rem/1.3 "Space Grotesk";letter-spacing:.05em;padding:17px 20px;border:1px solid #a57474;display:inline-flex;align-items:center;justify-content:space-between;gap:27px;transition:transform .2s,background .2s;transform:skew(-6deg)}.noir-btn:hover{transform:skew(-6deg) translateY(-3px)}.noir-primary{background:var(--accent);border-color:var(--accent);color:#fff7ed;box-shadow:5px 5px 0 #5c222c}.noir-ghost{color:#f8e8dc}.noir-ghost:hover{background:#342329}.noir-location{font:700 .7rem "Space Grotesk";letter-spacing:.09em;color:#a99591}.noir-cross{color:#e43c47;margin:0 8px}
-.noir-art{background:#1b1619;border:1px solid #70524b;box-shadow:13px 13px 0 #080709;transform:rotate(1.5deg);transition:transform .3s}.noir-art:hover{transform:rotate(0deg) translateY(-4px)}.noir-art-header,.noir-art-footer{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:13px 17px;font:700 .67rem "Space Grotesk";letter-spacing:.1em;color:#dcc8ba}.noir-art-header{border-bottom:1px solid #664947}.noir-art-footer{border-top:1px solid #664947}.noir-art-footer span:last-child{color:#ff8e83}.noir-illustration{padding:13px}.noir-illustration svg{display:block;width:100%;height:auto;aspect-ratio:480/560}.noir-bottom-stripe{position:relative;display:flex;gap:38px;align-items:center;justify-content:center;white-space:nowrap;overflow:hidden;padding:16px;background:var(--accent);color:#fff8e9;transform:rotate(-1.15deg) scale(1.03);font:700 .73rem "Space Grotesk";letter-spacing:.11em}.noir-bottom-stripe span:nth-child(even){font-size:1.1rem}
-.section{background:#111013;border-color:#48373b}.section-head h2:after{content:"_";color:var(--accent)}.section h2{color:#f8e9d8}.section-head .muted,.muted{color:#bdaaa0}.project,.project.featured{background:#221b1e;border:1px solid #655052;clip-path:none;box-shadow:8px 8px 0 #0b0a0b;border-radius:0}.project.featured{background:linear-gradient(125deg,#2a1c21,#20191d)}.project:hover{border-color:var(--accent)}.project:before{background:var(--accent)}.project .number,.project-link{color:#ff827b}.project p{color:#c9b9ad}.project h3{color:#fff1e3}.tag{border-color:#6a4e4f;color:#e7d2c5}.visual>div{background:#342128;border-color:#7d5253}.visual small{color:#ffc2a1}.visual .dividerline{border-color:var(--accent)}.metric{background:#21191d;border-color:#6a5152;box-shadow:6px 6px 0 #080708;border-radius:0}.metric strong,.metric:nth-child(2) strong{color:#ff635d}.metric:nth-child(2) strong{color:#f4d5b2}.metric p{color:#c9b7ad}.callout{background:#281b20;border-left-color:#ed5055;color:#e9cfc2}.experience .org{color:#ff7772}.experience p{color:#c7b8ad}.skillbox,.aside{background:#21191d;border-color:#5b4948;box-shadow:4px 4px 0 #090809}.skillbox p,.about-grid p,.aside p{color:#c4b4ac}.contact{background:radial-gradient(ellipse at 80% 70%,#53232875,transparent 57%),#191316}.btn.primary{background:var(--accent);color:#fff8eb;border-color:var(--accent)}.btn.primary:hover{background:#f5686b}.btn.secondary:hover{border-color:#f5686b;color:#f5686b}footer{border-top-color:#49373b}:focus-visible{outline-color:#ff7974}
-@media(max-width:960px){.noir-layout{grid-template-columns:minmax(0,1fr) minmax(275px,.84fr);gap:27px}.noir-headline{font-size:clamp(3rem,7vw,5.2rem)}.noir-index{margin-bottom:35px}.noir-btn{padding:14px 16px;gap:15px}.noir-art-header,.noir-art-footer{font-size:.52rem}}
-@media(max-width:730px){.noir-layout{grid-template-columns:1fr;gap:40px;padding-bottom:72px}.noir-hero{padding-top:45px!important}.noir-headline{font-size:clamp(3.7rem,12vw,6.2rem)}.noir-art{width:min(100% - 18px,470px);margin-inline:auto}.noir-index{margin-bottom:34px}.noir-buttons{margin-bottom:34px}.noir-bottom-stripe{gap:23px;font-size:.61rem;justify-content:flex-start}}
-@media(max-width:420px){.noir-headline{font-size:clamp(3rem,12.5vw,4rem)}.noir-index-r{display:none}.noir-tag{font-size:.65rem}.noir-location{font-size:.58rem}.noir-btn{font-size:.69rem;padding:13px 15px}}
-@media(prefers-reduced-motion:reduce){.noir-art,.noir-btn{transition:none!important}}
-
-
-/* Subtle motion system — noir, not neon */
-@keyframes noirEnter{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
-@keyframes noirWebDrift{0%,100%{transform:rotate(15deg) scale(1)}50%{transform:rotate(20deg) scale(1.04)}}
-@keyframes noirPulse{0%,100%{opacity:.75}50%{opacity:1}}
-.noir-copy{animation:noirEnter .85s cubic-bezier(.22,1,.36,1) both}
-.noir-art{animation:noirEnter 1s .16s cubic-bezier(.22,1,.36,1) both}
-.web-corner{animation:noirWebDrift 20s ease-in-out infinite}
-.red-square{animation:noirPulse 3s ease-in-out infinite}
-.motion-ready .reveal-on-scroll{opacity:0;transform:translateY(27px);transition:opacity .65s cubic-bezier(.22,1,.36,1),transform .65s cubic-bezier(.22,1,.36,1)}
-.motion-ready .reveal-on-scroll.in-view{opacity:1;transform:translateY(0)}
-.motion-ready .reveal-on-scroll:nth-child(2){transition-delay:.06s}
-.motion-ready .reveal-on-scroll:nth-child(3){transition-delay:.12s}
-.project{transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
-.project:hover{box-shadow:11px 12px 0 #090809;transform:translateY(-5px)}
-.noir-btn:focus-visible,.project-link:focus-visible{outline:2px solid #f3d9b7;outline-offset:4px}
-@media(prefers-reduced-motion:reduce){.noir-copy,.noir-art,.web-corner,.red-square{animation:none!important}.motion-ready .reveal-on-scroll{opacity:1!important;transform:none!important;transition:none!important}.project:hover{transform:none!important}}
-
-
-/* Focused web composition: one deliberate background illustration, never tiled */
-.section{position:relative;isolation:isolate;overflow:hidden;background:#171216}
-.section::before,.section::after{content:none}
-#work{background:linear-gradient(105deg,#191317,#221519 100%)}
-#work::before{content:"";position:absolute;z-index:-1;pointer-events:none;display:block;width:min(86vw,1050px);height:min(86vw,1050px);right:max(-375px,-22vw);top:70px;background:url("assets/noir-spiderweb.svg") center/contain no-repeat;opacity:.24;transform:rotate(-8deg);filter:drop-shadow(0 0 8px rgba(139,40,56,.1))}
-#work::after{content:"";position:absolute;z-index:-1;pointer-events:none;display:block;inset:0;background:linear-gradient(90deg,#191317a6 0,transparent 55%),linear-gradient(180deg,transparent 0,#191317 96%)}
-#impact{background:#21161a}#experience{background:#171317}#stack{background:#21171b}#about{background:#171317}
-.section-head,.projects,.metric-grid,.experience,.skills,.about-grid{position:relative;z-index:1}
-.noir-hero .web-corner{display:none}
-@media(max-width:700px){#work::before{width:690px;height:690px;right:-395px;top:80px;opacity:.13}}
-@media(prefers-reduced-motion:reduce){#work::before{animation:none}}
-.project.featured{position:relative}
-
-.project.featured::after{content:"FIELD NOTES / 01";position:absolute;top:17px;right:20px;font:700 .58rem 'Space Grotesk',sans-serif;letter-spacing:.14em;color:#c7988e}
-.work-divider{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:16px;margin:16px 0 1px;padding:13px 0 10px;border-top:1px solid #946165;color:#f4d9ca;font:700 .72rem 'Space Grotesk',sans-serif;letter-spacing:.17em}
-.work-divider span:last-child{font-size:.64rem;color:#af8d89}
-.personal-divider{margin-top:28px}
-.professional-card{border-color:#825356;background:linear-gradient(145deg,#2c1c22,#1b171c)}
-.professional-card:after{content:"";position:absolute;right:0;top:0;width:94px;height:94px;pointer-events:none;opacity:.37;background:linear-gradient(135deg,transparent 0 52%,#dd5b5c 52.5% 54%,transparent 54.5%),linear-gradient(45deg,transparent 0 69%,#dd5b5c 69.5% 71%,transparent 71.5%);clip-path:polygon(0 0,100% 0,100% 100%)}
-.professional-card .professional-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:18px;margin-top:25px;border-top:1px solid #68484e;color:#ed9c8f;font-size:.69rem;letter-spacing:.08em;font-weight:700}
-.professional-foot span{font-size:1.1rem}
-@media(max-width:650px){.section::before{background-size:140% auto;background-position:75% 20%;opacity:.23}.section::after{opacity:.55}.work-divider{flex-direction:column;align-items:flex-start;font-size:.67rem}.professional-card{min-height:0}}
-@media(prefers-reduced-motion:reduce){.section::before,.section::after,.noir-hero .web-corner{animation:none!important}}
-
-
-/* Mission dossier visuals: purpose-built engineering diagrams rather than generic cards */
-.mission-visual{height:111px;margin:13px 0 9px;padding:8px 13px;background:repeating-linear-gradient(135deg,#2b1c22 0 18px,#302025 18px 36px);border:1px solid #705056;border-left:3px solid #e45d64;position:relative;overflow:hidden;flex-shrink:0}
-.mission-visual::after{content:"MISSION FILE";position:absolute;right:12px;top:7px;font:700 8px/1 monospace;letter-spacing:1px;color:#8d6d69}
-.mission-visual svg{display:block;width:100%;height:100%;color:#f4c5b9;filter:drop-shadow(0 0 0 transparent)}
-.mission-ci{border-left-color:#f1ac91}.mission-dedup{border-left-color:#e74856}.mission-llm{border-left-color:#d5ac91}
-.professional-card{min-height:390px}
-.professional-card h3{margin-top:6px}
-.professional-card .tags{margin-top:10px}
-.professional-card .professional-foot{margin-top:auto}
-.project.featured{border-left:4px solid #e74856}
-.project.featured .visual{max-width:410px}
-.project.featured .visual>div{transform:skew(-3deg);border-left:3px solid #e45d64}
-.work-divider{background:linear-gradient(90deg,rgba(171,41,54,.17),transparent 85%);padding-left:12px}
-@media(max-width:650px){.professional-card{min-height:0}.mission-visual{height:105px}}
-
-
-/* Visible editorial spiderweb: a hero-scale artwork beside the work heading, not hidden as a pseudo-element */
-#work::before,#work::after{content:none!important}
-#work>.wrap{position:relative;z-index:1}
-.web-showcase{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:20px;align-items:center;min-height:435px;margin:-10px 0 36px;position:relative;isolation:isolate}
-.web-showcase-text{position:relative;z-index:2;padding:25px 0}
-.web-showcase-text h2{font-size:clamp(2.8rem,5.3vw,5.1rem);max-width:570px}
-.web-showcase-text .muted{font-size:1rem;max-width:440px}
-.web-showcase-note{display:inline-block;margin-top:26px;padding:10px 13px;border-left:3px solid #e16d69;background:#42252a;color:#efc8b7;font:700 .7rem 'Space Grotesk',sans-serif;letter-spacing:.1em}
-.web-showcase-art{height:420px;position:relative;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at center,rgba(126,32,48,.17),transparent 63%);overflow:visible}
-.web-showcase-art img{width:min(100%,510px);height:auto;display:block;opacity:.89;filter:drop-shadow(0 0 13px rgba(192,57,73,.35));transform:rotate(-8deg);animation:webBreathe 10s ease-in-out infinite}
-.web-art-marker{position:absolute;bottom:5px;right:5px;color:#d08a82;font:700 .62rem 'Space Grotesk',sans-serif;letter-spacing:.18em}
-@keyframes webBreathe{50%{transform:rotate(-5deg) scale(1.035)}}
-@media(max-width:770px){.web-showcase{grid-template-columns:1fr;gap:5px}.web-showcase-text{padding:18px 0}.web-showcase-art{height:min(90vw,420px);order:-1}.web-showcase-art img{width:min(90%,420px)}.web-showcase-note{margin-top:14px}}
-@media(prefers-reduced-motion:reduce){.web-showcase-art img{animation:none!important}}
-
-
-/* Opening choreography: one hero web arrives first, then content; no forced splash screen */
-.noir-layout{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:42px;min-height:650px}
-.hero-web-visual{position:relative;display:grid;place-items:center;min-height:520px;isolation:isolate}
-.hero-web-visual::before{content:"";position:absolute;inset:8% 5%;z-index:-1;border-radius:50%;background:radial-gradient(circle,rgba(163,36,54,.24),rgba(163,36,54,.08) 40%,transparent 70%)}
-.hero-web-orbit{width:min(100%,550px);aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;opacity:0;transform:scale(.7) rotate(-18deg);animation:webArrive 1.25s cubic-bezier(.15,.8,.24,1) .08s forwards}
-.hero-web-orbit img{display:block;width:100%;height:auto;filter:drop-shadow(0 0 17px rgba(207,69,82,.39))}
-.hero-web-caption{position:absolute;bottom:10px;left:0;right:0;display:flex;justify-content:space-between;gap:13px;padding:13px 5px;border-top:1px solid #90535b;font:700 .62rem 'Space Grotesk',sans-serif;letter-spacing:.12em;color:#edbdb2;opacity:0;animation:copyArrive .65s ease .9s forwards}
-.hero-web-pulse{color:#ed7b79}
-.noir-copy{opacity:0;transform:translateY(16px);animation:copyArrive .85s cubic-bezier(.22,1,.36,1) .7s forwards!important}
-.noir-hero{padding-top:55px!important}
-.web-showcase{display:block;min-height:0;margin:0 0 38px;padding:0}
-.web-showcase-text{max-width:750px;padding:4px 0}
-.web-showcase-text .muted{max-width:630px}
-.web-showcase-note{margin-top:12px}
-@keyframes webArrive{to{opacity:1;transform:scale(1) rotate(-7deg)}}
-@keyframes copyArrive{to{opacity:1;transform:translateY(0)}}
-@media(max-width:850px){.noir-layout{grid-template-columns:1fr;min-height:0}.hero-web-visual{order:-1;min-height:340px;max-width:530px;width:100%;margin:0 auto -18px}.hero-web-orbit{width:min(85%,400px)}.hero-web-caption{bottom:0}.noir-hero{padding-top:30px!important}}
-@media(max-width:550px){.hero-web-visual{min-height:300px}.hero-web-caption{font-size:.48rem}.noir-copy{padding-top:15px}.noir-headline{font-size:clamp(3rem,12.5vw,5rem)}}
-@media(prefers-reduced-motion:reduce){.hero-web-orbit,.hero-web-caption,.noir-copy{animation:none!important;opacity:1!important;transform:none!important}}
-
-
-/* Full-bleed Spider-Verse opening: a single complete web spans the whole viewport */
-.noir-hero{position:relative!important;min-height:min(90svh,870px)!important;padding:0!important;background:radial-gradient(ellipse at 50% 36%,#2c151d 0%,#171015 58%,#0e0b0e 100%)!important;display:flex!important;flex-direction:column;justify-content:center}
-.noir-hero .web-corner,.noir-hero .noir-grain,.noir-hero .hero-web-visual{display:none!important}
-.hero-full-web{position:absolute;inset:0;z-index:0;overflow:hidden;pointer-events:none;display:grid;place-items:center}
-.hero-full-web img{display:block;width:max(1050px,115vw);max-width:none;height:auto;aspect-ratio:1;object-fit:contain;opacity:0;transform:scale(.74) rotate(-11deg);transform-origin:center;filter:drop-shadow(0 0 17px rgba(177,51,66,.29));animation:fullWebEnter 1.35s cubic-bezier(.16,.76,.2,1) .06s forwards}
-.hero-focus-shade{position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 55% 53% at 50% 47%,rgba(15,11,15,.83) 0%,rgba(20,12,18,.68) 49%,rgba(20,12,18,.22) 76%,transparent 100%),linear-gradient(0deg,#171216 0%,transparent 15%,transparent 86%,#110d11b8 100%)}
-.noir-hero .noir-layout{position:relative;z-index:2;display:flex!important;justify-content:center;align-items:center;min-height:750px;width:100%;padding:110px 20px 92px;max-width:1160px}
-.noir-hero .noir-copy{max-width:835px;width:100%;text-align:center;opacity:0;transform:translateY(24px);animation:fullCopyEnter .85s cubic-bezier(.22,1,.36,1) .65s forwards!important}
-.noir-hero .noir-index{justify-content:center;margin-bottom:28px;flex-wrap:wrap}
-.noir-hero .noir-index-r{margin-left:0}
-.noir-hero .noir-headline{font-size:clamp(4.5rem,10.5vw,9.25rem);margin-bottom:26px;line-height:.89;letter-spacing:-.095em;text-shadow:0 7px 35px rgba(9,7,11,.65)}
-.noir-hero .noir-statement,.noir-hero .noir-description{margin-left:auto;margin-right:auto}
-.noir-hero .noir-statement{max-width:700px}
-.noir-hero .noir-description{max-width:620px}
-.noir-hero .noir-buttons{justify-content:center;margin-bottom:32px}
-.noir-hero .noir-location{color:#d7bbb0}
-.noir-hero .noir-bottom-stripe{position:relative;z-index:3}
-@keyframes fullWebEnter{to{opacity:.9;transform:scale(1) rotate(0deg)}}
-@keyframes fullCopyEnter{to{opacity:1;transform:translateY(0)}}
-@media(max-width:850px){.noir-hero .noir-layout{min-height:700px;padding:95px 20px 75px}.hero-full-web img{width:1100px}.noir-hero .noir-headline{font-size:clamp(3.8rem,11.5vw,7rem)}}
-@media(max-width:580px){.noir-hero .noir-layout{min-height:665px;padding:88px 17px 73px}.hero-full-web img{width:875px}.hero-focus-shade{background:radial-gradient(ellipse 76% 57% at 50% 45%,rgba(13,10,13,.87) 0%,rgba(20,13,17,.65) 66%,rgba(20,13,17,.25) 100%),linear-gradient(0deg,#171216 0%,transparent 23%,#120c12a1 100%)}.noir-hero .noir-headline{font-size:clamp(3.45rem,13.3vw,5rem)}.noir-hero .noir-index{font-size:.61rem;gap:6px}.noir-hero .noir-index-r{font-size:.58rem}.noir-hero .noir-statement{font-size:1.17rem}.noir-hero .noir-description{font-size:.88rem}.noir-hero .noir-buttons{margin-bottom:26px}.noir-hero .noir-btn{padding:12px 13px;font-size:.65rem;gap:9px}.noir-hero .noir-location{font-size:.56rem;line-height:1.7}}
-@media(prefers-reduced-motion:reduce){.hero-full-web img,.noir-hero .noir-copy{animation:none!important;opacity:1!important;transform:none!important}}
-
-
-/* Single visual world from the opening scene through the start of selected work */
-.opening-world{position:relative;isolation:isolate;overflow:hidden;background:#171216}
-.opening-world::before{content:"";position:absolute;z-index:0;pointer-events:none;top:-115px;left:50%;width:max(1540px,118vw);height:max(1540px,118vw);background:url("assets/noir-spiderweb.svg") center/contain no-repeat;opacity:0;transform:translateX(-50%) scale(.78) rotate(-9deg);filter:drop-shadow(0 0 22px rgba(209,53,75,.24));animation:sharedWebEnter 1.4s cubic-bezier(.15,.8,.24,1) forwards}
-.opening-world::after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(12,9,13,.18) 0%,rgba(19,11,17,.13) 18%,rgba(23,18,22,.35) 38%,#171216 67%,#171216 100%)}
-.opening-world>.noir-hero,.opening-world>#work{position:relative;z-index:1}
-.opening-world>.noir-hero{background:transparent!important;min-height:0!important;overflow:visible!important}
-.opening-world .hero-focus-shade{background:radial-gradient(ellipse 57% 50% at 50% 50%,rgba(14,10,14,.84) 0%,rgba(16,10,15,.67) 60%,rgba(16,10,15,.2) 100%);z-index:0}
-.opening-world .noir-hero .noir-layout{min-height:720px;padding-bottom:78px}
-.opening-world #work{background:transparent!important;border-top:0!important;padding-top:48px}
-.opening-world #work::before,.opening-world #work::after{display:none!important}
-.opening-world #work>.wrap{position:relative;z-index:2}
-.opening-world .web-showcase{position:relative;margin:0 0 42px;border-left:2px solid #b44e5b;padding:14px 0 12px 25px}
-.opening-world .web-showcase-text{max-width:740px}
-.opening-world .web-showcase-note{background:rgba(67,30,40,.62)}
-.opening-world .hero-bridge{display:flex;align-items:center;justify-content:center;gap:17px;padding:17px 5% 22px;color:#ebb3a8;font:700 .66rem 'Space Grotesk',sans-serif;letter-spacing:.2em;position:relative;z-index:2;background:linear-gradient(180deg,transparent,rgba(23,18,22,.4))}
-.opening-world .bridge-line{height:1px;width:clamp(45px,12vw,160px);background:linear-gradient(90deg,#ce6470,#6b363e)}
-.opening-world .project.featured{background:linear-gradient(135deg,rgba(51,30,40,.96),rgba(28,23,28,.98))}
-.opening-world .professional-card{background:linear-gradient(145deg,rgba(43,28,34,.98),rgba(27,23,28,.98))}
-@keyframes sharedWebEnter{to{opacity:.72;transform:translateX(-50%) scale(1) rotate(0)}}
-@media(max-width:850px){.opening-world::before{width:1220px;height:1220px;top:-40px}.opening-world .noir-hero .noir-layout{min-height:660px}.opening-world #work{padding-top:24px}}
-@media(max-width:580px){.opening-world::before{width:1030px;height:1030px;top:-70px}.opening-world .hero-bridge{font-size:.51rem;letter-spacing:.1em;gap:10px}.opening-world .web-showcase{padding-left:17px}.opening-world .noir-hero .noir-layout{min-height:630px}}
-@media(prefers-reduced-motion:reduce){.opening-world::before{animation:none!important;opacity:.72!important;transform:translateX(-50%)!important}}
-
-
-/* Unified Spider-Verse Noir design system: cinematic opening, restrained connected motifs afterwards */
-.opening-world::before{animation:sharedWebEnter 1.4s cubic-bezier(.15,.8,.24,1) both, webSlowTurn 28s ease-in-out 1.5s infinite alternate;will-change:transform,rotate}
-@keyframes webSlowTurn{from{rotate:-2deg}to{rotate:3deg}}
-.noir-index .name-reveal{display:inline-block;opacity:0;transform:translateY(12px);animation:revealName .6s cubic-bezier(.2,.75,.25,1) forwards}
-.noir-index .name-first{animation-delay:.78s}
-.noir-index .name-last{animation-delay:.96s}
-.noir-index .name-role{animation-delay:1.17s}
-.noir-hero .noir-headline>span{opacity:0;transform:translateY(16px);animation:revealName .7s cubic-bezier(.2,.75,.25,1) forwards}
-.noir-hero .noir-headline>span:nth-child(1){animation-delay:1.27s}
-.noir-hero .noir-headline>span:nth-child(2){animation-delay:1.48s}
-.noir-hero .noir-headline>span:nth-child(3){animation-delay:1.69s}
-@keyframes revealName{to{opacity:1;transform:translateY(0)}}
-.noir-hero .noir-copy{animation:fullCopyEnter .8s cubic-bezier(.22,1,.36,1) .34s forwards!important}
-.noir-hero .noir-index{justify-content:center;gap:11px}
-.noir-hero .noir-index-r{margin-left:10px}
-.visual-section-content{position:relative;z-index:2}
-#impact,#experience,#stack,#about{position:relative;overflow:hidden;isolation:isolate;border-top:1px solid #63434a}
-#impact{background:radial-gradient(ellipse at 84% 21%,rgba(114,38,52,.22),transparent 42%),linear-gradient(160deg,#21161c,#171317)}
-#impact::before{content:"";display:block;position:absolute;z-index:0;pointer-events:none;right:-270px;top:-280px;width:820px;height:820px;background:url("assets/noir-spiderweb.svg") center/contain no-repeat;opacity:.12;transform:rotate(8deg)}
-#impact .metric-grid{position:relative;z-index:2}
-#impact .metric{position:relative;overflow:hidden;border-top:2px solid #bb636a;background:linear-gradient(145deg,rgba(58,37,46,.86),rgba(33,26,34,.91));transition:transform .25s ease,border-color .25s ease}
-#impact .metric:hover{transform:translateY(-4px);border-color:#ea8884}
-#impact .metric::after{content:"";position:absolute;right:15px;top:16px;width:7px;height:7px;border:1px solid #e37d7c;transform:rotate(45deg)}
-#impact .callout{border-left:3px solid #e46b70;background:linear-gradient(90deg,#4a2630,#2c1d25)}
-#experience{background:radial-gradient(ellipse at 0% 62%,rgba(128,45,60,.14),transparent 46%),#191419}
-#experience .experience{position:relative;padding-left:36px;border-left:1px solid #a75362;transition:background .2s ease}
-#experience .experience::before{content:"";position:absolute;left:-7px;top:38px;width:12px;height:12px;background:#dd7375;transform:rotate(45deg);box-shadow:0 0 0 6px #251820}
-#experience .experience:last-child{border-left-color:transparent}
-#experience .experience:hover{background:linear-gradient(90deg,rgba(110,44,57,.1),transparent)}
-#stack{background:linear-gradient(145deg,#241821,#191419 64%,#231721)}
-#stack .skills{position:relative;z-index:2}
-#stack .skillbox{position:relative;overflow:hidden;background:linear-gradient(145deg,#322229,#211a20);border-color:#76525c;transition:transform .25s ease}
-#stack .skillbox::before{content:"";position:absolute;width:105px;height:105px;right:-50px;top:-60px;border:1px solid rgba(216,105,111,.45);border-radius:50%;box-shadow:0 0 0 19px rgba(216,105,111,.025),0 0 0 38px rgba(216,105,111,.025)}
-#stack .skillbox:hover{transform:translateY(-4px)}
-#about{background:radial-gradient(circle at 93% 65%,rgba(135,53,64,.21),transparent 39%),#1b151b}
-#about .aside{background:linear-gradient(140deg,#39242c,#241d25);border-top:2px solid #c86c70}
-#contact{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(ellipse at 80% 60%,#45212c,#1b131a 72%)}
-#contact::before{content:"";position:absolute;z-index:0;display:block;pointer-events:none;right:-190px;top:50%;width:min(840px,78vw);aspect-ratio:1;background:url("assets/noir-spiderweb.svg") center/contain no-repeat;opacity:.38;transform:translateY(-50%) rotate(-8deg);animation:contactWebDrift 24s ease-in-out infinite alternate}
-#contact::after{content:"";position:absolute;z-index:0;inset:0;background:linear-gradient(90deg,rgba(25,17,23,.97) 0%,rgba(25,17,23,.85) 43%,rgba(25,17,23,.1) 100%);pointer-events:none}
-#contact .wrap{position:relative;z-index:2}
-#contact h2,#contact p{max-width:650px}
-@keyframes contactWebDrift{from{rotate:-2deg}to{rotate:3deg}}
-@media(max-width:740px){#impact::before{width:540px;height:540px;top:-170px;right:-300px;opacity:.08}#experience .experience{padding-left:24px}#contact::before{width:560px;right:-340px;opacity:.22}#contact::after{background:linear-gradient(90deg,rgba(25,17,23,.93),rgba(25,17,23,.7))}.noir-hero .noir-index-r{margin-left:0}}
-@media(prefers-reduced-motion:reduce){.opening-world::before,#contact::before,.noir-index .name-reveal,.noir-hero .noir-headline>span{animation:none!important;rotate:0deg!important;opacity:1!important;transform:none!important}.opening-world::before{transform:translateX(-50%)!important}}
-
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Yogesh Murala, AI engineer in Bengaluru. Selected work in multi-agent systems, retrieval, evaluation, and LLM infrastructure.">
+  <meta name="theme-color" content="#090b14">
+  <title>Yogesh Murala | AI Engineering Portfolio</title>
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="preload" href="./assets/display.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./css/style.css">
+  <script type="module" src="./js/script.js"></script>
 </head>
-<body>
-<div class="grain" aria-hidden="true"></div>
-<header><div class="wrap nav"><a class="brand" href="#top">YM<span>.</span></a><nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#stack">Toolbox</a><a href="#about">About</a></nav><a class="nav-link" href="#contact">Let's connect ↗</a></div></header>
-<main id="top"><div class="opening-world">
-<section class="hero noir-hero" aria-labelledby="hero-heading">
-<div class="hero-focus-shade" aria-hidden="true"></div>
-<div class="wrap noir-layout">
-<div class="noir-copy">
-<div class="noir-index"><span class="red-square"></span><span class="name-reveal name-first">YOGESH</span><span class="name-reveal name-last">MURALA</span><span class="noir-index-r name-reveal name-role">/ APPLIED AI ENGINEERING</span></div>
-<div class="eyebrow noir-tag">ENGINEER BY DAY / BUILDER ALWAYS</div>
-<h1 id="hero-heading" class="noir-headline"><span>IDEAS.</span><span class="hero-outline">SYSTEMS.</span><span class="hero-accent">IMPACT<span class="dot">.</span></span></h1>
-<p class="noir-statement">I turn complex engineering problems into useful AI systems.</p>
-<p class="noir-description">I'm Yogesh, a Senior Engineer at Bosch. I build agentic workflows, retrieval systems, and LLM infrastructure grounded in actual engineering challenges.</p>
-<div class="noir-buttons"><a class="noir-btn noir-primary" href="#work">EXPLORE MY WORK <span>↗</span></a><a class="noir-btn noir-ghost" href="https://github.com/Yogesh-001" target="_blank" rel="noopener noreferrer">VIEW GITHUB ↗</a></div>
-<div class="noir-location">BASED IN BENGALURU <span class="noir-cross">✳</span> OPEN TO INTERNATIONAL AI ROLES</div>
-</div>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas class="ambient-web" id="ambient-web" width="840" height="840" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="nav-shell wrap">
+      <a class="wordmark" href="#home" aria-label="Yogesh Murala, home">
+        <img src="./assets/favicon.png" alt="" width="29" height="29">
+        <span>YOGESH<span class="wordmark-last"> MURALA</span></span>
+      </a>
+      <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span><span>Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#connect">Connect</a>
+      </nav>
+      <a class="header-github" href="https://github.com/Yogesh-001/" target="_blank" rel="noopener noreferrer"><span class="code-mark" aria-hidden="true">&lt;/&gt;</span> GitHub</a>
+    </div>
+  </header>
 
-</div><div class="hero-bridge" aria-hidden="true"><span>SCROLL TO EXPLORE</span><span class="bridge-line"></span><span>01 / ENGINEERING WORK</span></div></section>
-<section class="section" id="work"><div class="wrap">
-<div class="web-showcase"><div class="web-showcase-text"><div class="eyebrow">01 / Selected work</div><h2>Systems over demos.</h2><p class="muted">Five selected Bosch engineering systems plus independent projects. Professional work is described at a high level to respect confidential code and customer information.</p><span class="web-showcase-note">CONNECTED THINKING. ENGINEERED SYSTEMS.</span></div></div>
-<div class="projects">
-<article class="project featured"><div><div class="number">PROFESSIONAL WORK · BOSCH / 01 · FLAGSHIP CASE STUDY</div><h3>Documentation Analyzer</h3><p>Owned the development of a customer-facing AI assistant for navigating complex engineering information across documentation, source code, tests, configurations, and diagrams. Six specialist workers, source-aware retrieval, and structured evidence.</p><div class="tags"><span class="tag">Multi-agent orchestration</span><span class="tag">Hybrid retrieval</span><span class="tag">Python</span><span class="tag">Chroma / Tree-sitter</span></div><div class="project-link">Internal project · Architecture overview only</div></div><div class="visual" aria-label="Illustrative workflow"><div><span>Engineering question</span><small>INPUT</small></div><div class="dividerline"></div><div><span>Supervisor / routing</span><small>ORCHESTRATE</small></div><div class="dividerline"></div><div><span>Six specialist workers</span><small>INVESTIGATE</small></div><div class="dividerline"></div><div><span>Evidence-backed response</span><small>OUTPUT</small></div></div></article>
-<div class="work-divider"><span>MORE FROM BOSCH</span><span>02 — 05 / ENGINEERING SYSTEMS</span></div>
-<article class="project professional-card"><div class="number">PROFESSIONAL WORK · BOSCH / 02</div><div class="mission-visual mission-orchestration" role="img" aria-label="One supervisor distributing tasks to three specialist agents"><svg viewBox="0 0 340 96"><g fill="none" stroke="currentColor" stroke-width="1.7"><path d="M170 30 V50 M170 50 H60 V67 M170 50 V67 M170 50 H280 V67"/><path d="M138 5 H202 V30 H138Z M29 67 H91 V90 H29Z M139 67 H201 V90 H139Z M249 67 H311 V90 H249Z"/></g><g fill="currentColor" font-family="monospace" text-anchor="middle" font-size="9"><text x="170" y="21">ROUTER</text><text x="60" y="82">WORKER A</text><text x="170" y="82">WORKER B</text><text x="280" y="82">WORKER C</text></g></svg></div><h3>Shared Multi-Agent Runtime</h3><p>Built reusable supervisor/worker orchestration components that coordinate specialist agents, tool use, and investigation workflows across engineering applications.</p><div class="tags"><span class="tag">Supervisor / Worker</span><span class="tag">Agent routing</span><span class="tag">Python</span></div><div class="professional-foot">REUSABLE ENGINEERING COMPONENTS <span>↗</span></div></article>
-<article class="project professional-card"><div class="number">PROFESSIONAL WORK · BOSCH / 03</div><div class="mission-visual mission-ci" role="img" aria-label="A CI error log turning into a structured investigation result"><svg viewBox="0 0 340 96"><g font-family="monospace" font-size="10"><text x="10" y="20" fill="#eab3aa">CI RUN #482</text><text x="10" y="39" fill="#b7a19a">PASS  ········</text><text x="10" y="56" fill="#ef6f74">FAIL  ░░░░░░░░</text><text x="10" y="73" fill="#b7a19a">LOGS  1,240 lines</text><text x="235" y="20" fill="#f4d8c3">TRIAGE</text><text x="235" y="42" fill="#f4d8c3">EVIDENCE</text><text x="235" y="64" fill="#ef6f74">ISSUE →</text></g><path d="M150 50 H222 M211 40 L222 50 L211 60" stroke="#eb7774" stroke-width="2.3" fill="none"/></svg></div><h3>CI Investigation &amp; Jira Automation</h3><p>Worked on AI-assisted CI failure investigation using log filtering, error clustering, evidence extraction, and Jira integration. The team's workflow reduced manual triage effort by approximately 50%.</p><div class="tags"><span class="tag">CI/CD</span><span class="tag">Evidence analysis</span><span class="tag">Jira MCP</span></div><div class="professional-foot">~50% LESS MANUAL TRIAGE <span>↗</span></div></article>
-<article class="project professional-card"><div class="number">PROFESSIONAL WORK · BOSCH / 04</div><div class="mission-visual mission-dedup" role="img" aria-label="Visualization of lower token usage in the Jira deduplication workflow"><svg viewBox="0 0 340 96"><text x="10" y="22" fill="#f4d8c3" font-family="monospace" font-size="10">TOKEN / TICKET</text><rect x="10" y="36" width="290" height="13" rx="1" fill="#65404a"/><rect x="10" y="60" width="61" height="13" rx="1" fill="#e45d64"/><g font-size="9" font-family="monospace" fill="#eed0c3"><text x="310" y="46" text-anchor="end">BEFORE</text><text x="83" y="70">AFTER</text><text x="10" y="91" fill="#e45d64">70–80% FEWER TOKENS</text></g></svg></div><h3>Jira Deduplication Workflow</h3><p>Optimized bounded agent investigations with deterministic decisions, evidence checks, and ticket lifecycle actions. Reduced token usage per ticket from roughly 200–300K to 40–60K.</p><div class="tags"><span class="tag">LLM efficiency</span><span class="tag">Workflow orchestration</span><span class="tag">Validation</span></div><div class="professional-foot">~70–80% FEWER TOKENS / TICKET <span>↗</span></div></article>
-<article class="project professional-card"><div class="number">PROFESSIONAL WORK · BOSCH / 05</div><div class="mission-visual mission-llm" role="img" aria-label="Two language model services connected to GPU inference and lifecycle operations"><svg viewBox="0 0 340 96"><g font-family="monospace" font-size="10" fill="#f4d8c3"><text x="12" y="21">vLLM</text><text x="12" y="47">llama.cpp</text><text x="243" y="34">GPU</text><text x="243" y="53" fill="#e87b72">SERVICE</text></g><g fill="none" stroke="#df7770" stroke-width="1.6"><rect x="2" y="3" width="100" height="26"/><rect x="2" y="31" width="100" height="26"/><path d="M102 16 H163 V42 H230 M102 44 H230"/><rect x="230" y="17" width="100" height="50"/></g><g stroke="#d8bca9" opacity=".4"><path d="M15 83 H326 M45 79 V87 M90 79 V87 M135 79 V87 M180 79 V87 M225 79 V87 M270 79 V87"/></g></svg></div><h3>Self-Hosted LLM Infrastructure</h3><p>Deployed and operated quantized open-source models on local GPUs using vLLM and llama.cpp. Automated model switching and service lifecycle for team experimentation and testing.</p><div class="tags"><span class="tag">vLLM</span><span class="tag">llama.cpp</span><span class="tag">GPU inference</span><span class="tag">Linux / systemd</span></div><div class="professional-foot">MODEL SERVING &amp; OPERATIONS <span>↗</span></div></article>
-<div class="work-divider personal-divider"><span>BEYOND THE DAY JOB</span><span>SELECTED PUBLIC REPOSITORIES</span></div>
-<article class="project"><div class="number">OPEN SOURCE / PERSONAL PROJECT</div><h3>Industrial Knowledge Intelligence</h3><p>Connects industrial documents, maintenance knowledge, and equipment relationships through retrieval, a knowledge graph, and an engineering-focused assistant.</p><div class="tags"><span class="tag">RAG</span><span class="tag">NetworkX</span><span class="tag">Gradio</span><span class="tag">Evaluation</span></div><a class="project-link" href="https://github.com/Yogesh-001/Industrial_Knowledge_Intelligence" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
-<article class="project"><div class="number">OPEN SOURCE / PERSONAL PROJECT</div><h3>AI Debugging Agent</h3><p>An exploration of domain-specific bug analysis using a small fine-tuned language model, local inference, and an application interface.</p><div class="tags"><span class="tag">PyTorch</span><span class="tag">QLoRA</span><span class="tag">Ollama</span><span class="tag">FastAPI</span></div><a class="project-link" href="https://github.com/Yogesh-001/ai-deugging-agent" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
-<article class="project"><div class="number">OPEN SOURCE / PERSONAL PROJECT</div><h3>MCP Research Assistant</h3><p>Research assistant connecting a tool-using agent to independent MCP tools for paper retrieval, summarization, and comparison.</p><div class="tags"><span class="tag">LangGraph</span><span class="tag">MCP</span><span class="tag">ChromaDB</span><span class="tag">Ollama</span></div><a class="project-link" href="https://github.com/Yogesh-001/MCP_Research_Assistant" target="_blank" rel="noopener noreferrer">Explore repository ↗</a></article>
-<article class="project"><div class="number">EXPERIMENTAL / IN DEVELOPMENT</div><h3>Research to Implementation</h3><p>Early-stage architecture exploring whether a multi-agent pipeline can turn research papers into verifiable PyTorch implementations. A design exploration, not a finished product.</p><div class="tags"><span class="tag">Architecture</span><span class="tag">PyTorch</span><span class="tag">Agent design</span></div><a class="project-link" href="https://github.com/Yogesh-001/Research-to-Implementation" target="_blank" rel="noopener noreferrer">View work in progress ↗</a></article>
-</div>
-</div></section>
-</div>
-<section class="section" id="impact"><div class="wrap visual-section-content"><div class="eyebrow">02 / Engineering impact</div><h2>What the work changed.</h2><p class="muted">Approximate team outcomes from internal engineering workflows, not independently audited benchmarks.</p><div class="metric-grid"><div class="metric"><strong>~50%</strong><p>Less manual CI failure triage effort</p></div><div class="metric"><strong>70–80%</strong><p>Lower token usage per ticket in a Jira deduplication workflow</p></div><div class="metric"><strong>6</strong><p>Source-specialized workers in the Documentation Analyzer</p></div></div><div class="callout">I care about the part after the prototype: good retrieval, bounded tool use, evaluation, deployment, and knowing when a system fails.</div></div></section>
-<section class="section" id="experience"><div class="wrap visual-section-content"><div class="eyebrow">03 / Experience</div><h2>Where I've worked.</h2><div class="experience"><div><div class="period">Aug 2023 — Present</div><div class="org">Bosch Global Software Technologies</div></div><div><h3>Senior Engineer</h3><p>AI engineering across multi-agent systems, engineering-document intelligence, CI/CD investigation workflows, Jira integrations, LLM inference, and evaluation. Ownership of Documentation Analyzer and reusable orchestration components.</p></div></div><div class="experience"><div><div class="period">Sep 2022 — May 2023</div><div class="org">Bosch Global Software Technologies</div></div><div><h3>Project Trainee</h3><p>Computer vision and embedded AI experimentation, including YOLOv5 object detection, deployment benchmarking with TVM and TensorRT, and preprocessing pipelines for large image datasets.</p></div></div></div></section>
-<section class="section" id="stack"><div class="wrap visual-section-content"><div class="eyebrow">04 / Toolbox</div><h2>Tools I reach for.</h2><div class="skills"><div class="skillbox"><h3>Agents & retrieval</h3><p>LangChain, LangGraph, MCP, RAG, Chroma, Qdrant, vector + BM25 search, NetworkX, Tree-sitter</p></div><div class="skillbox"><h3>Models & ML</h3><p>Python, PyTorch, Transformers, fine-tuning, evaluation, embeddings, scikit-learn, computer vision</p></div><div class="skillbox"><h3>Infrastructure</h3><p>Azure OpenAI, vLLM, llama.cpp, Docker, Kubernetes, GitHub Actions, GPU inference, Linux</p></div></div></div></section>
-<section class="section" id="about"><div class="wrap visual-section-content"><div class="about-grid"><div><div class="eyebrow">05 / A little about me</div><h2>Curious by default.<br>Practical by design.</h2><p>My path into AI started with computer vision and model optimization. These days I'm especially interested in the systems surrounding models: how they access tools, retrieve the right context, and turn uncertain outputs into something engineers can use.</p><p>Outside of my day job, I build and explore ideas around applied AI, model training, and developer tooling. I enjoy moving between the model layer and the product layer.</p></div><aside class="aside"><h3>At a glance</h3><p><strong>Based in</strong><br>Bengaluru, India</p><p><strong>Education</strong><br>B.Tech · 2019–2023</p><p><strong>Interested in</strong><br>Applied AI, GenAI, ML engineering and forward-deployed AI roles</p></aside></div></div></section>
-<section class="contact" id="contact"><div class="wrap visual-section-content"><div class="eyebrow">06 / Let's talk</div><h2>Working on something challenging in AI?</h2><p>I'm open to connecting with engineers, researchers, and teams building practical AI systems, including opportunities with international relocation.</p><div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/yogesh-murala-a356571aa/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="btn secondary" href="https://github.com/Yogesh-001" target="_blank" rel="noopener noreferrer">See GitHub ↗</a></div></div></section>
-</main><footer><div class="wrap foot"><span>© <span id="year">2026</span> Yogesh Murala</span><span>Built for clarity, not buzzwords.</span><a href="#top">Back to top ↑</a></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-<script>
-(function(){
-  var reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(reduced||!('IntersectionObserver' in window))return;
-  var blocks=document.querySelectorAll('.section-head, .project, .metric, .experience, .skillbox, .about-grid, .contact .wrap');
-  blocks.forEach(function(el){el.classList.add('reveal-on-scroll')});
-  document.body.classList.add('motion-ready');
-  var observer=new IntersectionObserver(function(entries){
-    entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('in-view');observer.unobserve(entry.target)}});
-  },{threshold:.09,rootMargin:'0px 0px 20px 0px'});
-  blocks.forEach(function(el){observer.observe(el)});
-})();
-</script>
-</body></html>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-scanlines" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow hero-role"><span class="accent-line"></span> AI ENGINEER</p>
+          <h1 id="hero-name" aria-label="Yogesh Murala">
+            <span class="name-window" aria-hidden="true"><span class="name-word">Yogesh</span></span>
+            <span class="name-window" aria-hidden="true"><span class="name-word name-outline">Murala</span></span>
+          </h1>
+          <p class="hero-summary">I build AI agents, retrieval systems, and the infrastructure to run and evaluate them.</p>
+          <p class="hero-context">Senior Engineer at Bosch Global Software Technologies <span aria-hidden="true">·</span> <span>Bengaluru, India</span></p>
+          <div class="hero-actions">
+            <a class="button primary" href="#work">Explore my work</a>
+            <a class="button secondary" href="https://github.com/Yogesh-001/" target="_blank" rel="noopener noreferrer">View GitHub</a>
+          </div>
+        </div>
+
+        <div class="hero-art">
+          <div class="web-stage" aria-hidden="true">
+            <span class="web-orbit"></span>
+            <canvas id="hero-web" width="1000" height="1000"></canvas>
+          </div>
+          <button type="button" class="motion-control" aria-pressed="false"><span class="motion-icon" aria-hidden="true"></span><span class="motion-label">Pause motion</span></button>
+        </div>
+      </div>
+      <dl class="wrap hero-metrics" id="impact" aria-label="Selected engineering outcomes">
+        <div><dt>Less manual CI triage</dt><dd>≈50<span>%</span></dd></div>
+        <div><dt>Fewer tokens per dedup ticket</dt><dd>≈70–80<span>%</span></dd></div>
+        <div><dt>Specialist workers in the analyzer</dt><dd>6</dd></div>
+      </dl>
+    </section>
+
+    <section class="section work-section" id="work" tabindex="-1" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="accent-line"></span> PROJECTS</p>
+            <h2 id="work-title">Selected work<span class="heading-period">.</span></h2>
+          </div>
+          <p>Engineering case studies from Bosch and independent projects.</p>
+        </div>
+        <div class="work-controls">
+          <div class="filters" role="group" aria-label="Filter by project type">
+            <button type="button" data-filter="all" aria-pressed="true">All work</button>
+            <button type="button" data-filter="agents" aria-pressed="false">Agents</button>
+            <button type="button" data-filter="retrieval" aria-pressed="false">Retrieval</button>
+            <button type="button" data-filter="llmops" aria-pressed="false">LLMOps</button>
+            <button type="button" data-filter="research" aria-pressed="false">Research</button>
+          </div>
+          <p class="project-count" id="project-count" role="status"></p>
+        </div>
+        <div class="project-grid" id="project-grid"></div>
+        <noscript><p>Enable JavaScript to explore the case studies. Independent work is available on <a href="https://github.com/Yogesh-001/">GitHub</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="section-heading about-heading">
+          <div>
+            <p class="eyebrow"><span class="accent-line"></span> BACKGROUND</p>
+            <h2 id="about-title">About me<span class="heading-period">.</span></h2>
+          </div>
+        </div>
+        <div class="about-layout">
+          <div class="about-story">
+            <p class="about-lead">I’m Yogesh, an AI engineer working on how models find evidence, use tools, and fit into engineering workflows.</p>
+            <p>At Bosch, I’ve built Python-based agents for documentation and CI investigation, developed reusable orchestration components, and operated local GPU inference for team experimentation. I started in computer vision, working on object detection and benchmarking inference for ADAS.</p>
+            <div class="skill-groups" id="stack" aria-label="Technical skills">
+              <div><h3>Agents &amp; evaluation</h3><p>Python, LangGraph, MCP, workflow testing</p></div>
+              <div><h3>Retrieval</h3><p>Vector search, BM25, graph retrieval, Tree-sitter</p></div>
+              <div><h3>LLM infrastructure</h3><p>vLLM, llama.cpp, Docker, GitHub Actions</p></div>
+            </div>
+          </div>
+          <div class="experience" id="experience" aria-label="Experience and education">
+            <article>
+              <p class="experience-date">AUG 2023 – PRESENT</p>
+              <h3>Senior Engineer</h3>
+              <p>Bosch Global Software Technologies</p>
+            </article>
+            <article>
+              <p class="experience-date">SEP 2022 – MAY 2023</p>
+              <h3>Project Trainee</h3>
+              <p>Bosch Global Software Technologies</p>
+            </article>
+            <article>
+              <p class="experience-date">2019 – 2023</p>
+              <h3>Bachelor of Technology</h3>
+              <p>CGPA 9.16</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section connect-section" id="connect" aria-labelledby="connect-title">
+      <div class="wrap">
+        <div class="connect-panel" id="contact">
+          <div>
+            <h2 id="connect-title">Let’s connect<span class="heading-period">.</span></h2>
+            <p>I’m interested in applied AI, agent systems, and LLM platform engineering.</p>
+          </div>
+          <div class="connect-actions">
+            <a class="button primary" href="https://www.linkedin.com/in/yogesh-murala-a356571aa/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a>
+            <a class="button secondary" href="https://github.com/Yogesh-001/" target="_blank" rel="noopener noreferrer"><span class="code-mark" aria-hidden="true">&lt;/&gt;</span> View GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-content"><p>Yogesh Murala <span aria-hidden="true">·</span> Bengaluru, India</p><a href="#home">Back to top</a></div>
+  </footer>
+
+  <dialog class="case-dialog" id="case-dialog" aria-labelledby="case-title">
+    <div class="dialog-heading">
+      <div>
+        <p class="eyebrow" id="case-meta"></p>
+        <h2 id="case-title"></h2>
+      </div>
+      <button type="button" class="dialog-close" aria-label="Close case study" autofocus>×</button>
+    </div>
+    <div class="case-body">
+      <p class="case-lead" id="case-lead"></p>
+      <div class="case-tabs" role="tablist" aria-label="Case study sections">
+        <button role="tab" type="button" id="overview-tab" aria-controls="overview-panel" aria-selected="true">Overview</button>
+        <button role="tab" type="button" id="build-tab" aria-controls="build-panel" aria-selected="false" tabindex="-1">How it works</button>
+      </div>
+      <section id="overview-panel" class="case-panel" role="tabpanel" aria-labelledby="overview-tab" tabindex="0"></section>
+      <section id="build-panel" class="case-panel" role="tabpanel" aria-labelledby="build-tab" tabindex="0" hidden></section>
+      <ul id="case-stack" class="pill-list" aria-label="Technologies"></ul>
+      <div class="case-actions" id="case-actions"></div>
+    </div>
+  </dialog>
+</body>
+</html>
